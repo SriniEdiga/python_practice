@@ -1,0 +1,14 @@
+name: github runner
+
+on: push
+
+jobs:
+  run-job:
+    runs-on: self-hosted
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: create directoru
+        run: mkdir sriki
